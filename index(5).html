@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOCHNAYA BRATVA — Penguasa Mutlak Las Venturas</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts (Cinzel & Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Configuration Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#080808',
+                            card: '#120D0B',
+                            crimson: '#DC2626',
+                            crimsonDark: '#991B1B',
+                            brownDark: '#221512',
+                            brownBorder: '#3D241E',
+                            goldAccent: '#C5A059'
+                        }
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        inter: ['Inter', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'glow-red': '0 0 20px -3px rgba(220, 38, 38, 0.4)',
+                        'glow-red-lg': '0 0 40px -5px rgba(220, 38, 38, 0.5)',
+                        'glow-brown': '0 0 25px -5px rgba(34, 21, 18, 0.8)',
+                        'card-depth': '0 15px 35px -10px rgba(0, 0, 0, 0.9)'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #080808;
+            color: #E5E7EB;
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-hero-overlay {
+            background-image: linear-gradient(to bottom, rgba(8, 8, 8, 0.75), rgba(8, 8, 8, 0.98)), url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-transition {
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-transition:hover {
+            transform: translateY(-8px);
+            border-color: #DC2626;
+            box-shadow: 0 15px 35px -5px rgba(220, 38, 38, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-brand-black text-gray-200 antialiased selection:bg-brand-crimson selection:text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-brand-black/90 backdrop-blur-md border-b border-brand-brownBorder/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-brand-brownDark border border-brand-crimson/50 flex items-center justify-center group-hover:border-brand-crimson transition-colors shadow-glow-red">
+                    <i data-lucide="shield" class="w-5 h-5 text-brand-crimson"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-cinzel text-xl sm:text-2xl font-black tracking-widest text-white group-hover:text-brand-crimson transition-colors">
+                        NOCHNAYA
+                    </span>
+                    <span class="text-[9px] font-mono tracking-widest text-gray-500 uppercase -mt-1">Las Venturas</span>
+                </div>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-widest uppercase text-gray-400">
+                <a href="#about" class="hover:text-brand-crimson transition-colors">Filosofi</a>
+                <a href="#hierarchy" class="hover:text-brand-crimson transition-colors">Hirarki</a>
+                <a href="#territory" class="hover:text-brand-crimson transition-colors">Wilayah</a>
+                <a href="#join" class="hover:text-brand-crimson transition-colors">Inisiasi</a>
+            </div>
+
+            <a href="#join" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 bg-brand-crimson hover:bg-brand-crimsonDark text-white text-xs font-bold uppercase tracking-widest rounded transition-all shadow-glow-red">
+                <span>Kirim Penghormatan</span>
+                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-16 bg-hero-overlay overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-brand-black/90"></div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+            <!-- Badge Top -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-brownDark/90 border border-brand-crimson/40 text-brand-crimson text-xs font-bold tracking-widest uppercase mb-8 shadow-glow-red">
+                <i data-lucide="crown" class="w-3.5 h-3.5"></i>
+                <span>PENGUASA MUTLAK LAS VENTURAS</span>
+            </div>
+
+            <!-- Title -->
+            <h1 class="font-cinzel text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black tracking-widest text-white mb-6 drop-shadow-2xl">
+                NOCHNAYA
+            </h1>
+
+            <div class="w-36 h-1 bg-gradient-to-r from-transparent via-brand-crimson to-transparent mx-auto mb-8"></div>
+
+            <!-- Subtitle -->
+            <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-gray-300 font-light leading-relaxed mb-10">
+                Ditempa oleh Darah. Dipersatukan oleh Kehormatan. Memegang Kendali Penuh Atas Gemerlap dan Bayangan Las Venturas.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-5">
+                <a href="#join" class="w-full sm:w-auto px-8 py-4 bg-brand-crimson hover:bg-brand-crimsonDark text-white font-bold tracking-widest uppercase text-xs sm:text-sm rounded shadow-glow-red-lg transition-all flex items-center justify-center gap-3 group">
+                    <i data-lucide="user-check" class="w-4 h-4 group-hover:scale-110 transition-transform"></i>
+                    <span>Bergabung / Inisiasi</span>
+                </a>
+                <a href="#hierarchy" class="w-full sm:w-auto px-8 py-4 bg-brand-brownDark/80 hover:bg-brand-brownBorder border border-brand-brownBorder hover:border-brand-crimson/60 text-gray-200 font-bold tracking-widest uppercase text-xs sm:text-sm rounded transition-all flex items-center justify-center gap-3">
+                    <i data-lucide="sitemap" class="w-4 h-4"></i>
+                    <span>Pelajari Hirarki</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-32 bg-gradient-to-t from-brand-black to-transparent pointer-events-none"></div>
+    </section>
+
+    <!-- ABOUT / PHILOSOPHY SECTION -->
+    <section id="about" class="py-24 bg-brand-black relative border-y border-brand-brownBorder/40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Quote Block -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-gradient-to-b from-brand-brownDark to-brand-black p-8 sm:p-10 rounded-lg border border-brand-brownBorder shadow-card-depth">
+                        <div class="absolute -top-3 -left-3 w-8 h-8 border-t-2 border-l-2 border-brand-crimson"></div>
+                        <div class="absolute -bottom-3 -right-3 w-8 h-8 border-b-2 border-r-2 border-brand-crimson"></div>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-3 text-brand-crimson">
+                                <i data-lucide="flame" class="w-7 h-7"></i>
+                                <span class="font-cinzel text-lg font-bold tracking-wider text-white">FILOSOFI BESI</span>
+                            </div>
+                            <blockquote class="text-gray-300 italic font-light leading-relaxed border-l-2 border-brand-crimson/60 pl-4 text-sm sm:text-base">
+                                "Di bawah gemerlap Las Venturas, kami tidak meminta kehormatan — kami mengambilnya melalui disiplin, loyalitas tanpa cela, dan keberanian mutlak."
+                            </blockquote>
+                            <div class="pt-4 border-t border-brand-brownBorder/60 flex justify-between items-center text-xs text-gray-400 font-mono">
+                                <span>KODE BRATVA</span>
+                                <span class="text-brand-crimson font-bold">LOYALITAS MUTLAK</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-brand-crimson text-xs font-bold uppercase tracking-widest">
+                        <span class="w-8 h-px bg-brand-crimson"></span>
+                        <span>FONDASI KEKUASAAN</span>
+                    </div>
+                    <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-wide">
+                        Mengapa Nochnaya Tak Pernah Terkalahkan
+                    </h2>
+                    <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+                        <strong class="text-white">Nochnaya Bratva</strong> memegang kendali penuh atas Las Venturas bukan melalui gertakan, melainkan struktur komando yang solid dan loyalitas tanpa kompromi. Kami tidak tergolong mudah dikalahkan karena setiap tindakan didasari perencanaan matang, eksekusi tanpa cela, dan proteksi persaudaraan yang tak tembus.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                        <div class="p-4 bg-brand-brownDark/40 border border-brand-brownBorder/70 rounded">
+                            <i data-lucide="shield-check" class="w-6 h-6 text-brand-crimson mb-2"></i>
+                            <h3 class="font-cinzel font-bold text-white text-sm mb-1">Loyalitas Tinggi</h3>
+                            <p class="text-xs text-gray-400">Pengkhianatan adalah dosa yang tidak mengenal kata maaf.</p>
+                        </div>
+                        <div class="p-4 bg-brand-brownDark/40 border border-brand-brownBorder/70 rounded">
+                            <i data-lucide="swords" class="w-6 h-6 text-brand-crimson mb-2"></i>
+                            <h3 class="font-cinzel font-bold text-white text-sm mb-1">Disiplin Baja</h3>
+                            <p class="text-xs text-gray-400">Setiap perintah dari puncak hirarki dijalankan dengan presisi.</p>
+                        </div>
+                        <div class="p-4 bg-brand-brownDark/40 border border-brand-brownBorder/70 rounded">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-brand-crimson mb-2"></i>
+                            <h3 class="font-cinzel font-bold text-white text-sm mb-1">Dominasi LV</h3>
+                            <p class="text-xs text-gray-400">Penguasaan teritorial dari batas wilayah hingga pusat kota.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HIERARCHY / RANKS SECTION -->
+    <section id="hierarchy" class="py-24 bg-brand-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <div class="inline-flex items-center gap-2 text-brand-crimson text-xs font-bold uppercase tracking-widest">
+                    <i data-lucide="git-merge" class="w-4 h-4"></i>
+                    <span>STRUKTUR KOMANDO</span>
+                </div>
+                <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-wide">
+                    Tingkatan Hirarki
+                </h2>
+                <div class="w-24 h-1 bg-brand-crimson mx-auto"></div>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Tujuh pilar utama yang menyusun kekuatan Nochnaya. Setiap rantai komando memiliki fungsi strategis untuk menjaga stabilitas keluarga.
+                </p>
+            </div>
+
+            <!-- Grid 7 Hierarchy Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                
+                <!-- 1. Pakhan -->
+                <div class="bg-gradient-to-b from-brand-brownDark to-brand-card p-6 rounded-lg border border-brand-brownBorder card-transition relative group flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 text-[10px] font-mono font-bold text-brand-crimson bg-brand-crimson/10 border border-brand-crimson/30 px-2 py-0.5 rounded">
+                        RANK I
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-brand-crimson/20 border border-brand-crimson/50 rounded flex items-center justify-center text-brand-crimson mb-5 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+                            <i data-lucide="crown" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-cinzel text-2xl font-bold text-white mb-1">Pakhan</h3>
+                        <p class="text-xs font-bold text-brand-crimson uppercase tracking-wider mb-4">Pemimpin Tertinggi</p>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+                            Pemegang kekuasaan mutlak atas seluruh keputusan keluarga, pergerakan bisnis, dan penentuan arah kebijakan Nochnaya di Las Venturas.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-brownBorder/60 flex items-center justify-between text-xs text-gray-400">
+                        <span>Otoritas</span>
+                        <span class="text-white font-bold">100% Mutlak</span>
+                    </div>
+                </div>
+
+                <!-- 2. Zakone -->
+                <div class="bg-gradient-to-b from-brand-brownDark to-brand-card p-6 rounded-lg border border-brand-brownBorder card-transition relative group flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 text-[10px] font-mono font-bold text-brand-crimson bg-brand-crimson/10 border border-brand-crimson/30 px-2 py-0.5 rounded">
+                        RANK II
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-brand-crimson/20 border border-brand-crimson/50 rounded flex items-center justify-center text-brand-crimson mb-5 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+                            <i data-lucide="gavel" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-cinzel text-2xl font-bold text-white mb-1">Zakone</h3>
+                        <p class="text-xs font-bold text-brand-crimson uppercase tracking-wider mb-4">Wakil Pemimpin / Tangan Kanan</p>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+                            Pelaksana hukum internal dan pengawas kedisiplinan. Memastikan instruksi Pakhan dijalankan tanpa keraguan di setiap lini.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-brownBorder/60 flex items-center justify-between text-xs text-gray-400">
+                        <span>Fungsi</span>
+                        <span class="text-white font-bold">Pengawas Hukum</span>
+                    </div>
+                </div>
+
+                <!-- 3. Sove -->
+                <div class="bg-gradient-to-b from-brand-brownDark to-brand-card p-6 rounded-lg border border-brand-brownBorder card-transition relative group flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 text-[10px] font-mono font-bold text-brand-crimson bg-brand-crimson/10 border border-brand-crimson/30 px-2 py-0.5 rounded">
+                        RANK III
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-brand-crimson/20 border border-brand-crimson/50 rounded flex items-center justify-center text-brand-crimson mb-5 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+                            <i data-lucide="brain" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-cinzel text-2xl font-bold text-white mb-1">Sove</h3>
+                        <p class="text-xs font-bold text-brand-crimson uppercase tracking-wider mb-4">Penasihat / Strategis</p>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+                            Otak diplomasi dan taktik jangka panjang. Bertanggung jawab mengatur strategi aliansi, perundingan, dan perluasan wilayah.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-brownBorder/60 flex items-center justify-between text-xs text-gray-400">
+                        <span>Fungsi</span>
+                        <span class="text-white font-bold">Strategi & Diplomasi</span>
+                    </div>
+                </div>
+
+                <!-- 4. Obschak -->
+                <div class="bg-gradient-to-b from-brand-brownDark to-brand-card p-6 rounded-lg border border-brand-brownBorder card-transition relative group flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 text-[10px] font-mono font-bold text-brand-crimson bg-brand-crimson/10 border border-brand-crimson/30 px-2 py-0.5 rounded">
+                        RANK IV
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-brand-crimson/20 border border-brand-crimson/50 rounded flex items-center justify-center text-brand-crimson mb-5 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+                            <i data-lucide="coins" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-cinzel text-2xl font-bold text-white mb-1">Obschak</h3>
+                        <p class="text-xs font-bold text-brand-crimson uppercase tracking-wider mb-4">Pengelola Kas & Keuangan</p>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+                            Manajer perbendaharaan bersama keluarga. Mengatur arus dana bisnis, logistik amunisi, dan alokasi aset operasional.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-brownBorder/60 flex items-center justify-between text-xs text-gray-400">
+                        <span>Fungsi</span>
+                        <span class="text-white font-bold">Keuangan & Logistik</span>
+                    </div>
+                </div>
+
+                <!-- 5. Brigadir -->
+                <div class="bg-gradient-to-b from-brand-brownDark to-brand-card p-6 rounded-lg border border-brand-brownBorder card-transition relative group flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 text-[10px] font-mono font-bold text-brand-crimson bg-brand-crimson/10 border border-brand-crimson/30 px-2 py-0.5 rounded">
+                        RANK V
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-brand-crimson/20 border border-brand-crimson/50 rounded flex items-center justify-center text-brand-crimson mb-5 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-cinzel text-2xl font-bold text-white mb-1">Brigadir</h3>
+                        <p class="text-xs font-bold text-brand-crimson uppercase tracking-wider mb-4">Kapten Skuad Lapangan</p>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+                            Komandan taktis di lapangan. Memimpin unit Boyevik untuk mengamankan distrik dan menyelesaikan operasi langsung.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-brownBorder/60 flex items-center justify-between text-xs text-gray-400">
+                        <span>Fungsi</span>
+                        <span class="text-white font-bold">Komando Lapangan</span>
+                    </div>
+                </div>
+
+                <!-- 6. Boyevik -->
+                <div class="bg-gradient-to-b from-brand-brownDark to-brand-card p-6 rounded-lg border border-brand-brownBorder card-transition relative group flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 text-[10px] font-mono font-bold text-brand-crimson bg-brand-crimson/10 border border-brand-crimson/30 px-2 py-0.5 rounded">
+                        RANK VI
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-brand-crimson/20 border border-brand-crimson/50 rounded flex items-center justify-center text-brand-crimson mb-5 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+                            <i data-lucide="crosshair" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-cinzel text-2xl font-bold text-white mb-1">Boyevik</h3>
+                        <p class="text-xs font-bold text-brand-crimson uppercase tracking-wider mb-4">Prajurit / Petarung</p>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+                            Garda pertahanan dan penindak utama. Anggota teruji yang mengawal bisnis, aset, dan kehormatan keluarga.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-brownBorder/60 flex items-center justify-between text-xs text-gray-400">
+                        <span>Fungsi</span>
+                        <span class="text-white font-bold">Garda Terdepan</span>
+                    </div>
+                </div>
+
+                <!-- 7. Yorka -->
+                <div class="bg-gradient-to-b from-brand-brownDark to-brand-card p-6 rounded-lg border border-brand-brownBorder card-transition relative group flex flex-col justify-between lg:col-span-2 xl:col-span-1">
+                    <div class="absolute top-4 right-4 text-[10px] font-mono font-bold text-brand-crimson bg-brand-crimson/10 border border-brand-crimson/30 px-2 py-0.5 rounded">
+                        RANK VII
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-brand-crimson/20 border border-brand-crimson/50 rounded flex items-center justify-center text-brand-crimson mb-5 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+                            <i data-lucide="user-plus" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-cinzel text-2xl font-bold text-white mb-1">Yorka</h3>
+                        <p class="text-xs font-bold text-brand-crimson uppercase tracking-wider mb-4">Anggota Baru / Prospect</p>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+                            Rekrut dalam masa percobaan. Diuji kesetiaan dan ketahanannya sebelum berhak menyandangkan nama Nochnaya.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-brand-brownBorder/60 flex items-center justify-between text-xs text-gray-400">
+                        <span>Fungsi</span>
+                        <span class="text-white font-bold">Masa Inisiasi</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TERRITORY / BUSINESS SECTION -->
+    <section id="territory" class="py-24 bg-gradient-to-b from-brand-black via-brand-brownDark/50 to-brand-black border-y border-brand-brownBorder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-brand-crimson text-xs font-bold uppercase tracking-widest">
+                        <i data-lucide="map" class="w-4 h-4"></i>
+                        <span>CENGKERAMAN TERITORIAL</span>
+                    </div>
+                    <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-wide">
+                        Kekuasaan di Tanah Las Venturas
+                    </h2>
+                    <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+                        Las Venturas adalah tempat di mana taruhan tinggi dan lampu neon bertemu. Di bawah bayang-bayang kasino megah, Nochnaya memegang kontrol penuh atas jalur distribusi, pusat logistik, serta pengamanan sektor komersial utama.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4 p-4 bg-brand-card/80 border border-brand-brownBorder rounded">
+                            <div class="p-2 bg-brand-crimson/20 border border-brand-crimson/40 rounded text-brand-crimson">
+                                <i data-lucide="building-2" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-cinzel font-bold text-white text-sm">Sektor Hiburan & Kasino</h4>
+                                <p class="text-xs text-gray-400 mt-0.5">Pengawasan penuh pada keamanan dan integritas transaksi besar.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 bg-brand-card/80 border border-brand-brownBorder rounded">
+                            <div class="p-2 bg-brand-crimson/20 border border-brand-crimson/40 rounded text-brand-crimson">
+                                <i data-lucide="truck" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-cinzel font-bold text-white text-sm">Jalur Logistik & Perdagangan</h4>
+                                <p class="text-xs text-gray-400 mt-0.5">Akses tanpa hambatan di seluruh koridor utama masuk dan keluar kota.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-8 bg-brand-card/90 border border-brand-brownBorder rounded-lg text-center relative overflow-hidden group">
+                            <div class="font-cinzel text-5xl font-black text-brand-crimson mb-2">100%</div>
+                            <div class="text-white font-bold text-xs uppercase tracking-widest mb-2">Teritorial Las Venturas</div>
+                            <p class="text-xs text-gray-400">Dominasi mutlak tanpa celah bagi pengaruh luar.</p>
+                        </div>
+
+                        <div class="p-8 bg-brand-card/90 border border-brand-brownBorder rounded-lg text-center relative overflow-hidden group">
+                            <div class="font-cinzel text-5xl font-black text-brand-crimson mb-2">0%</div>
+                            <div class="text-white font-bold text-xs uppercase tracking-widest mb-2">Toleransi Pengkhianatan</div>
+                            <p class="text-xs text-gray-400">Standar kedisiplinan yang tak bisa ditawar.</p>
+                        </div>
+
+                        <div class="p-8 bg-brand-card/90 border border-brand-brownBorder rounded-lg text-center sm:col-span-2 relative overflow-hidden group">
+                            <div class="font-cinzel text-5xl font-black text-brand-crimson mb-2">7</div>
+                            <div class="text-white font-bold text-xs uppercase tracking-widest mb-2">Pilar Komando Terstruktur</div>
+                            <p class="text-xs text-gray-400">Dari Pakhan hingga Yorka, seluruh anggota bergerak sebagai satu kesatuan.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CODE OF SILENCE / JOIN SECTION (CTA) -->
+    <section id="join" class="py-24 bg-brand-black relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-gradient-to-b from-brand-brownDark/90 to-brand-card border border-brand-brownBorder rounded-xl p-8 sm:p-12 shadow-card-depth relative">
+                <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+                    <div class="inline-flex items-center gap-2 text-brand-crimson text-xs font-bold uppercase tracking-widest">
+                        <i data-lucide="lock" class="w-4 h-4"></i>
+                        <span>KODE KERAHASIAAN (OMERTÀ)</span>
+                    </div>
+                    <h2 class="font-cinzel text-3xl sm:text-4xl font-bold text-white tracking-wide">
+                        Kirim Penghormatan / Permohonan Inisiasi
+                    </h2>
+                    <p class="text-xs sm:text-sm text-gray-400">
+                        Isi formulir di bawah ini untuk mengajukan diri sebagai Prospect (Yorka) atau membuka hubungan kerja sama resmi.
+                    </p>
+                </div>
+
+                <form onsubmit="event.preventDefault(); alert('Permohonan Anda telah terkirim ke dewan Nochnaya.');" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-2">Nama Lengkap / Alias</label>
+                            <input type="text" required placeholder="Contoh: Viktor 'Sombra' Rostova" class="w-full bg-brand-black/80 border border-brand-brownBorder focus:border-brand-crimson text-white text-sm rounded p-3.5 outline-none transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-2">Jenis Permohonan</label>
+                            <select class="w-full bg-brand-black/80 border border-brand-brownBorder focus:border-brand-crimson text-white text-sm rounded p-3.5 outline-none transition-colors">
+                                <option value="prospect">Pendaftaran Prospect (Yorka)</option>
+                                <option value="diplomacy">Hubungan Diplomasi / Aliansi</option>
+                                <option value="tribute">Kirim Penghormatan / Bisnis</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-2">Frekuensi & Latar Belakang</label>
+                        <input type="text" required placeholder="Sebutkan pengalaman atau rekam jejak Anda di Las Venturas" class="w-full bg-brand-black/80 border border-brand-brownBorder focus:border-brand-crimson text-white text-sm rounded p-3.5 outline-none transition-colors">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-2">Pesan Pernyataan Loyalitas</label>
+                        <textarea rows="4" required placeholder="Tuliskan komitmen Anda terhadap aturan dan nilai Nochnaya..." class="w-full bg-brand-black/80 border border-brand-brownBorder focus:border-brand-crimson text-white text-sm rounded p-3.5 outline-none transition-colors resize-none"></textarea>
+                    </div>
+
+                    <div class="pt-2">
+                        <button type="submit" class="w-full py-4 bg-brand-crimson hover:bg-brand-crimsonDark text-white font-bold tracking-widest uppercase text-xs sm:text-sm rounded shadow-glow-red transition-all flex items-center justify-center gap-3">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span>Kirimkan Dokumen Kerahasiaan</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-black pt-16 pb-12 border-t border-brand-brownBorder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-12 border-b border-brand-brownBorder/50">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-brownDark border border-brand-crimson flex items-center justify-center">
+                        <i data-lucide="shield" class="w-5 h-5 text-brand-crimson"></i>
+                    </div>
+                    <div>
+                        <span class="font-cinzel text-xl font-bold text-white tracking-widest block">NOCHNAYA BRATVA</span>
+                        <span class="text-[10px] text-gray-500 uppercase tracking-widest">Las Venturas Division</span>
+                    </div>
+                </div>
+
+                <div class="text-center md:text-right">
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Motto Kesetiaan</p>
+                    <p class="font-cinzel text-brand-crimson font-bold text-base sm:text-lg tracking-wider">"Absolute Loyalty or Nothing."</p>
+                </div>
+            </div>
+              
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+                <p>&copy; NOCHNAYA BRATVA — LAS VENTURAS. All Rights Reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-brand-crimson transition-colors">Privasi</a>
+                    <a href="#" class="hover:text-brand-crimson transition-colors">Protokol</a>
+                    <a href="#" class="hover:text-brand-crimson transition-colors">Akses Internal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html> 
+<<head>
+  <title>AUDIO/VIDIO AUTOPLAY</title>
+  </head>
+<h1> AUDIO / VIDIO AUTOLPLAY<h1>
+<body style="background: ur1(black.jpg);"
+background-size: fixed;"
+<audio autoplay
+   <source src= "file:///C:/Users/henzy/Downloads/%D0%A2%D0%B5%D0%BC%D0%BD%D0%B0%D1%8F%20%D0%BD%D0%BE%D1%87%D1%8C(1).mp3
+   " type="audio/mp3"/
+</audio>
